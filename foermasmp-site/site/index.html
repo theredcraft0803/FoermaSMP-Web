@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Förma SMP</title>
+  <meta name="description" content="Förma SMP – Minecraft Java 26.3. IP: foermasmp.trcsh.playit.plus">
+  <meta name="theme-color" content="#0B1220">
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="sky" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#top" aria-label="Förma SMP – nach oben">
+        <img class="brand__logo" src="logo.png" alt="Förma SMP">
+      </a>
+      <nav class="nav">
+        <a href="#regeln">Regeln</a>
+        <a class="nav__cta" href="https://discord.gg/mKw7gg6naR" target="_blank" rel="noopener">Discord</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <section class="hero">
+      <div class="hero__media">
+        <img class="hero__logo" src="logo.png" alt="Förma SMP" width="1254" height="1254">
+      </div>
+
+      <div class="hero__info">
+        <h1 class="sr-only">Förma SMP</h1>
+        <p class="label">Serveradresse</p>
+        <div class="ip">
+          <code id="server-ip">foermasmp.trcsh.playit.plus</code>
+          <button class="btn btn--primary" id="copy-btn" type="button">IP kopieren</button>
+        </div>
+
+        <div class="chips">
+          <div class="chip status" id="status" data-state="loading">
+            <span class="status__dot"></span>
+            <span id="status-text">Status …</span>
+            <span class="chip__sub" id="status-players"></span>
+          </div>
+          <div class="chip">Java <strong>26.3</strong></div>
+          <a class="chip chip--link" href="https://foermasmp-site.trcsh.playit.plus/bluemap/" target="_blank"
+            rel="noopener">Baugebiet <strong>4000 × 4000</strong></a>
+        </div>
+
+        <div class="countdown">
+          <p class="label">Start am 18.12. um 19:00 Uhr</p>
+          <div class="countdown__grid" id="countdown">
+            <div class="tile"><span class="tile__num" data-unit="days">00</span><span class="tile__label">Tage</span>
+            </div>
+            <div class="tile"><span class="tile__num" data-unit="hours">00</span><span class="tile__label">Std</span>
+            </div>
+            <div class="tile"><span class="tile__num" data-unit="minutes">00</span><span class="tile__label">Min</span>
+            </div>
+            <div class="tile"><span class="tile__num" data-unit="seconds">00</span><span class="tile__label">Sek</span>
+            </div>
+          </div>
+          <p class="countdown__done" id="countdown-done" hidden>Server hat gestartet</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="links">
+      <a class="link" href="https://foermasmp-site.trcsh.playit.plus/bluemap/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 4L3 6.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5L9 4z" />
+          <path d="M9 4v13.5M15 6.5V20" />
+        </svg>
+        <span class="link__title">BlueMap</span>
+        <span class="link__sub">Baugebiet 4000 × 4000</span>
+      </a>
+      <a class="link" href="https://foermasmp-site.trcsh.playit.plus/claims/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <rect x="3.5" y="3.5" width="7" height="7" rx="1" />
+          <rect x="13.5" y="3.5" width="7" height="7" rx="1" />
+          <rect x="3.5" y="13.5" width="7" height="7" rx="1" />
+          <path d="M13.5 17h7M17 13.5v7" />
+        </svg>
+        <span class="link__title">Claims</span>
+        <span class="link__sub">Wer wo baut</span>
+      </a>
+      <a class="link" href="https://foermasmp-site.trcsh.playit.plus/stats/" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M4 20h16" />
+          <path d="M7 16v-5M12 16V6M17 16v-8" />
+        </svg>
+        <span class="link__title">Statistiken</span>
+        <span class="link__sub">Spielerwerte</span>
+      </a>
+      <a class="link link--discord" href="https://discord.gg/mKw7gg6naR" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 5h14a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H10l-4 3v-3H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z" />
+        </svg>
+        <span class="link__title">Discord</span>
+        <span class="link__sub">Infos &amp; Tickets</span>
+      </a>
+    </section>
+
+    <p class="note">Eigenes Gebiet claimen? <a href="https://discord.gg/mKw7gg6naR" target="_blank"
+        rel="noopener">Ticket im Discord</a> oder Admin fragen.</p>
+
+    <section id="regeln" class="rules">
+      <h2>Regeln</h2>
+
+      <div class="rules__grid">
+        <div class="rules__col">
+          <h3 class="pill pill--ok">Erlaubt</h3>
+          <ul class="rule-list rule-list--ok">
+            <li><strong>PvP &amp; Kills</strong></li>
+            <li><strong>Trollen &amp; Pranks</strong><span>ohne Basen zu beschädigen</span></li>
+          </ul>
+        </div>
+
+        <div class="rules__col">
+          <h3 class="pill pill--no">Verboten</h3>
+          <ul class="rule-list rule-list--no">
+            <li class="rule--wide"><strong>Base außerhalb des Baugebiets</strong><span>Basen nur im Gebiet von 4000 ×
+                4000 Blöcken, siehe BlueMap</span></li>
+            <li><strong>Basen beschädigen</strong><span>auch keine einzelnen Blöcke, Kisten, Türen</span></li>
+            <li><strong>Explosionen an Basen</strong><span>TNT, Betten, Kristalle</span></li>
+            <li><strong>Aus Basen stehlen</strong><span>keine Kisten plündern</span></li>
+            <li><strong>Player-Loot behalten</strong><span>immer komplett zurückgeben</span></li>
+            <li><strong>Endloses Killen</strong><span>Spieler muss weiterspielen können</span></li>
+            <li><strong>Dauer-Targeting</strong><span>niemanden grundlos verfolgen</span></li>
+            <li><strong>Hacks &amp; Cheats</strong></li>
+            <li><strong>Bugusing &amp; Exploits</strong></li>
+            <li><strong>Echter Streit</strong><span>bleibt auf dem Server</span></li>
+            <li><strong>Verbotene Bauwerke</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>FörmaSMP 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

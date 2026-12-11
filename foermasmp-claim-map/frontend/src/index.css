@@ -1,0 +1,98 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ground: #0b1220;
+  --color-panel: #142238;
+  --color-raised: #1c3050;
+  --color-line: #2a4268;
+  --color-ink: #e3f2fd;
+  --color-muted: #8fa9c4;
+  --color-grass: #2196f3;
+  --color-grass-dark: #1565c0;
+  --color-danger: #e5645a;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: dark;
+}
+
+@layer components {
+  .panel {
+    @apply rounded-xl border border-line bg-panel/95 shadow-xl shadow-black/30;
+  }
+  .btn {
+    @apply inline-flex min-h-9 cursor-pointer items-center justify-center gap-2 rounded-lg border border-line bg-raised px-3 py-1.5 text-sm font-medium hover:border-muted focus-visible:outline-2 focus-visible:outline-grass disabled:cursor-not-allowed disabled:opacity-45;
+  }
+  .btn-primary {
+    @apply border-grass-dark bg-grass text-ground shadow-[inset_0_-3px_0_var(--color-grass-dark)] hover:border-grass-dark hover:brightness-110;
+  }
+  .btn-danger {
+    @apply text-danger hover:border-danger;
+  }
+  .field {
+    @apply w-full rounded-lg border border-line bg-ground px-3 py-2 text-base focus:border-grass focus:outline-none sm:text-sm;
+  }
+  .label {
+    @apply mb-1 block text-sm text-muted;
+  }
+}
+
+.leaflet-container {
+  background: var(--color-ground);
+  font: inherit;
+}
+.zoomed-in .map-image {
+  image-rendering: pixelated;
+}
+.leaflet-popup-content-wrapper,
+.leaflet-popup-tip {
+  background: var(--color-panel);
+  color: var(--color-ink);
+  border: 1px solid var(--color-line);
+}
+.leaflet-popup-content {
+  max-width: 16rem;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+.leaflet-bar a {
+  background: var(--color-panel) !important;
+  color: var(--color-ink) !important;
+  border-color: var(--color-line) !important;
+}
+.picking,
+.picking .leaflet-interactive,
+.picking .leaflet-grab {
+  cursor: crosshair;
+}
+.vertex {
+  display: grid;
+  place-items: center;
+}
+.vertex::after {
+  content: '';
+  width: 12px;
+  height: 12px;
+  background: #fff;
+  border: 2px solid #0b1220;
+}
+.vertex-selected::after {
+  width: 16px;
+  height: 16px;
+  background: var(--color-grass);
+}
+.vertex-mid::after {
+  width: 8px;
+  height: 8px;
+  opacity: 0.7;
+  border-radius: 50%;
+}
