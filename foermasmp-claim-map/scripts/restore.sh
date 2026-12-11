@@ -1,11 +1,8 @@
-#!/bin/sh
-# Ersetzt alle Daten durch den Inhalt eines Backups: sh scripts/restore.sh backups/DATEI.tar.gz
 set -eu
 [ $# -eq 1 ] && [ -f "$1" ] || { echo "Aufruf: sh scripts/restore.sh backups/DATEI.tar.gz" >&2; exit 1; }
 file="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")"
 cd "$(dirname "$0")/.."
 
-# Erst prüfen, dann löschen
 tar tzf "$file" | grep -q 'claimmap\.sqlite$' || { echo "Das ist kein gültiges Claim-Map-Backup." >&2; exit 1; }
 printf 'Alle aktuellen Daten werden ersetzt. Fortfahren? [j/N] '
 read -r answer

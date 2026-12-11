@@ -1,5 +1,3 @@
-#!/bin/sh
-# Sichert Datenbank und Karten nach backups/. Das Backend wird dafür kurz angehalten.
 set -eu
 cd "$(dirname "$0")/.."
 umask 077
