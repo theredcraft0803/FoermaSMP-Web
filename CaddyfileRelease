@@ -7,13 +7,6 @@ foermasmp-site.trcsh.playit.plus {
         file_server
     }
 
-    @comingSoon path /bluemap /bluemap/* /stats /stats/*
-    handle @comingSoon {
-    root * /opt/foermasmp-site-errors
-        rewrite * /coming-soon.html
-        file_server
-    }
-
     redir /bluemap /bluemap/ 308
     redir /claims /claims/ 308
     redir /stats /stats/ 308
