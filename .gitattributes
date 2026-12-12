@@ -1,1 +1,2 @@
-foermasmp-release/release.tcl linguist-language=Tcl
+*.tsx linguist-language=TypeScript
+*.tcl linguist-language=Tcl
