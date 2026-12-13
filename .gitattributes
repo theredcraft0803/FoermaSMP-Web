@@ -1,2 +1,3 @@
 *.tsx linguist-language=TypeScript
 *.tcl linguist-language=Tcl
+*.sh linguist-language=Shell
